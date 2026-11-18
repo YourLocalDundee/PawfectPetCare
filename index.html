@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<!--
+    Name:       Joseph Medeiros
+    Date:       November 17, 2026
+    Assignment: W13-P: Pawfect Pet Care (Bootstrap SPA)
+    Filename:   index.html
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawfect Pet Care | Grooming, Daycare and Boarding</title>
+    <!-- Bootstrap 5 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80" tabindex="0">
+
+    <!-- Bootstrap navbar: sticky to the top, links scroll to each section -->
+    <nav class="navbar navbar-expand-md navbar-dark sticky-top paw-nav" id="mainNav" aria-label="Main">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#top">Pawfect Pet Care</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks"
+                    aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navLinks">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#faqs">FAQs</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero text-center" id="top">
+        <div class="container py-5">
+            <h1 class="display-5 fw-bold">Pawfect Pet Care</h1>
+            <p class="lead mb-4">Grooming, daycare and overnight boarding for dogs, cats and the occasional bunny.</p>
+            <a href="#services" class="btn btn-light btn-lg me-2">See Our Services</a>
+            <a href="#faqs" class="btn btn-outline-light btn-lg">Read the FAQs</a>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Carousel: 3 images with captions and indicators -->
+        <section id="gallery" class="py-5">
+            <div class="container">
+                <h2 class="text-center mb-4">Gallery</h2>
+                <div id="petCarousel" class="carousel slide shadow rounded overflow-hidden" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#petCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#petCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#petCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="images/playyard.jpg" class="d-block w-100" alt="A group of dogs of different breeds playing together outdoors at a pet daycare">
+                            <div class="carousel-caption">
+                                <h3>Play Yard</h3>
+                                <p>A fenced, shaded yard where daycare pups run, play and make friends.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/grooming-room.jpg" class="d-block w-100" alt="A groomer trimming a Yorkshire Terrier on a grooming table">
+                            <div class="carousel-caption">
+                                <h3>Grooming Studio</h3>
+                                <p>Baths, haircuts and nail trims from groomers who take their time.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="images/cat-suite.jpg" class="d-block w-100" alt="A gray cat napping on a sunny windowsill">
+                            <div class="carousel-caption">
+                                <h3>Cat Suites</h3>
+                                <p>Quiet rooms with window perches, far away from the barking.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#petCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#petCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Row of 3 cards using the grid -->
+        <section id="services" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center mb-4">Services</h2>
+                <div class="row g-4">
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="images/daycare.jpg" class="card-img-top" alt="Two golden retrievers playing in a sunny dog park">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Daycare</h3>
+                                <p class="card-text">Drop off in the morning and pick up a tired, happy dog. Group play is split by size and energy level, with nap breaks after lunch.</p>
+                                <a href="#faqs" class="btn btn-paw mt-auto">Daycare FAQs</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="images/grooming.jpg" class="card-img-top" alt="A groomer drying a Yorkshire Terrier with a towel after a bath">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Grooming</h3>
+                                <p class="card-text">Full baths, breed haircuts, nail trims and ear cleaning. Every groom ends with a bandana and a treat.</p>
+                                <a href="#faqs" class="btn btn-paw mt-auto">Grooming FAQs</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="card h-100 shadow-sm">
+                            <img src="images/boarding.jpg" class="card-img-top" alt="A small black and white dog sleeping on a soft blanket">
+                            <div class="card-body d-flex flex-column">
+                                <h3 class="card-title h5">Boarding</h3>
+                                <p class="card-text">Overnight stays in private rooms with soft beds, two walks a day and a photo update sent to you every evening.</p>
+                                <a href="#faqs" class="btn btn-paw mt-auto">Boarding FAQs</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Accordion: FAQs -->
+        <section id="faqs" class="py-5">
+            <div class="container faq-wrap">
+                <h2 class="text-center mb-4">FAQs</h2>
+                <div class="accordion" id="faqAccordion">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                                What should I bring for overnight stays?
+                            </button>
+                        </h3>
+                        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Bring your pet's regular food in labeled bags, any medications with written directions, and one comfort item like a blanket or toy that smells like home. We supply the beds, bowls and treats.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                                Can I tour the facility?
+                            </button>
+                        </h3>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Yes. Tours run every weekday from 10 a.m. to 3 p.m. and take about 15 minutes. You'll see the play yard, grooming studio and boarding rooms, and you're welcome to bring your pet along.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                                What vaccinations are required?
+                            </button>
+                        </h3>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Dogs need current rabies, DHPP and Bordetella. Cats need current rabies and FVRCP. Please send your vet records at least 48 hours before the first visit.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                                Do you take pets other than dogs and cats?
+                            </button>
+                        </h3>
+                        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                We board rabbits, guinea pigs and small birds in a separate quiet room. Call ahead so we can make sure we have the right setup ready.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="paw-footer text-center py-4">
+        <p class="mb-1">&copy; 2026 Pawfect Pet Care &middot; A fictional business made for CIS 130 &middot; Photos from <a href="https://www.pexels.com">Pexels</a></p>
+        <p class="mb-0"><a href="#top">Back to top</a> &middot; <a href="../index.html">My home page</a></p>
+    </footer>
+
+    <!-- Bootstrap 5 JS bundle (carousel, collapse, accordion, scrollspy) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
