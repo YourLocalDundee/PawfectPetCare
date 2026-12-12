@@ -11,8 +11,8 @@ Pawfect Pet Care is a single-page website for a fictional pet grooming, daycare 
 
 [View Pawfect Pet Care live](https://ozarktechwebdev.com/fall26/josephm/pawfectpetcare/)
 
-## Live Landing Page
+## Class Landing Page
 
-My landing page: https://ozarktechwebdev.com/fall26/josephm/
+This is a screenshot of my class landing page from November 2026, when this project was turned in.
 
-![Screenshot of my live landing page](landing-page.jpg)
+![Screenshot of my class landing page in November 2026](landing-page.jpg)
